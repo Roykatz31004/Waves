@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WavesWatch</string>
+    <string-array name="wave_options">
+        <item>Daily</item>
+        <item>Hourly</item>
+
+    </string-array>
+</resources>

@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="84dp"
+    android:height="85dp"
+    android:viewportWidth="84"
+    android:viewportHeight="85">
+  <group>
+    <clip-path
+        android:pathData="M6,15h78v70h-78z"/>
+  </group>
+  <path
+      android:pathData="M40.527,62.178 L40.527,69.45"
+      android:strokeWidth="4.82"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M25.282,55.789 L20.2,60.931"
+      android:strokeWidth="4.81933"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M18.967,40.362 L11.78,40.362"
+      android:strokeWidth="4.79111"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M25.282,24.936 L20.2,19.794"
+      android:strokeWidth="4.81933"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M40.527,18.546 L40.527,11.274"
+      android:strokeWidth="4.79111"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M55.773,24.936 L60.855,19.794"
+      android:strokeWidth="4.81933"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M62.087,40.362 L69.274,40.362"
+      android:strokeWidth="4.79111"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M55.773,55.789 L60.855,60.931"
+      android:strokeWidth="4.81933"
+      android:fillColor="#00000000"
+      android:strokeColor="#FFA500"
+      android:strokeLineCap="round"/>
+  <path
+      android:pathData="M52.505,40.362C52.505,47.056 47.142,52.482 40.527,52.482 33.912,52.482 28.549,47.056 28.549,40.362 28.549,33.668 33.912,28.242 40.527,28.242 47.142,28.242 52.505,33.668 52.505,40.362Z"
+      android:strokeWidth="4.82"
+      android:fillColor="#FFA500"
+      android:strokeColor="#FFA500"/>
+</vector>
